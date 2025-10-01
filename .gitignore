@@ -78,3 +78,8 @@ db.sqlite3
 
 # Various
 .turbo
+
+# ------ hidden-files ------
+uv.lock
+-bak-*
+*.bak
